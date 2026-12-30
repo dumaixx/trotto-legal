@@ -1,6 +1,6 @@
 # Polityka prywatności aplikacji Trotto
 
-Data ostatniej aktualizacji: 20.07.2026
+Data ostatniej aktualizacji: 30.12.2026
 
 Niniejsza Polityka prywatności wyjaśnia, jakie dane są przetwarzane w aplikacji mobilnej Trotto, w jakim celu oraz jakie prawa przysługują użytkownikowi.
 
@@ -27,6 +27,7 @@ W zależności od sposobu korzystania z aplikacji możemy przetwarzać następuj
 - imię użytkownika,
 - hasło w postaci technicznego skrótu/hasha,
 - identyfikator Google, jeśli użytkownik korzysta z logowania przez Google,
+- identyfikator Apple, jeśli użytkownik korzysta z logowania przez Apple,
 - zdjęcie profilowe, jeśli użytkownik je doda.
 
 ### Dane pupili
@@ -44,6 +45,29 @@ W zależności od sposobu korzystania z aplikacji możemy przetwarzać następuj
 - czas trwania spaceru,
 - historia spacerów,
 - powiązanie spaceru z wybranym pupilem.
+
+### Nagrody i ranking
+
+- liczba dni ze spacerem z rzędu,
+- zdobyte nagrody i data ich zdobycia,
+- dystans zaliczony do miesięcznego rankingu,
+- wybór, czy pokazywać imię w rankingu.
+
+W rankingu biorą udział wszyscy użytkownicy, którzy w danym miesiącu ukończyli spacer z zaliczonym dystansem. Inni zalogowani użytkownicy mogą zobaczyć pierwszą dziesiątkę: miejsce, wymyśloną nazwę ze znaczkiem i dystans. Imię jest widoczne tylko wtedy, gdy użytkownik sam to włączy, i można je w każdej chwili ukryć. Zdjęcia, dane pupili i trasy nie są pokazywane w rankingu.
+
+### Statystyki użycia i raporty o awariach
+
+Tylko za zgodą użytkownika aplikacja wysyła do Google Firebase:
+
+- informacje o otwieranych ekranach i korzystaniu z aplikacji,
+- raporty o awariach i błędach,
+- dane techniczne, takie jak model urządzenia, wersja systemu i aplikacji, przybliżony region oraz identyfikator instalacji aplikacji.
+
+Nie przekazujemy w tym celu imienia, adresu e-mail, danych pupili ani tras GPS. Zgodę można w każdej chwili wycofać w ustawieniach aplikacji.
+
+### Dane techniczne logowania
+
+Podczas logowania serwer może zapisać w logach adres e-mail, identyfikator konta, adres IP, informację o urządzeniu lub aplikacji (user agent) oraz wynik próby logowania. Używamy ich do ochrony kont i rozwiązywania problemów.
 
 ### Zgłoszenia problemów
 
@@ -63,6 +87,7 @@ Lokalizacja jest używana do:
 - zapisania trasy spaceru,
 - pokazania przebiegu spaceru na mapie,
 - obliczenia dystansu i czasu spaceru,
+- obliczenia dystansu w rankingu, z pominięciem przejazdów,
 - zapisania historii spacerów.
 
 Trotto nie śledzi lokalizacji po zakończeniu spaceru. Po naciśnięciu przycisku zakończenia spaceru zbieranie lokalizacji zostaje zatrzymane.
@@ -75,9 +100,9 @@ Użytkownik może opcjonalnie dodać zdjęcie profilowe oraz zdjęcie pupila.
 
 Zdjęcia są używane wyłącznie do prezentacji profilu użytkownika lub pupila w aplikacji.
 
-## 5. Logowanie przez Google
+## 5. Logowanie przez Google i Apple
 
-Aplikacja umożliwia logowanie przez Google. W takim przypadku przetwarzamy dane potrzebne do utworzenia i obsługi konta, w szczególności adres e-mail i identyfikator Google.
+Aplikacja umożliwia logowanie przez Google i Apple. W takim przypadku przetwarzamy dane potrzebne do utworzenia i obsługi konta, w szczególności imię, adres e-mail i identyfikator Google lub Apple. Jeśli użytkownik ukryje swój adres e-mail podczas logowania przez Apple, otrzymujemy adres zastępczy utworzony przez Apple.
 
 ## 6. Czego nie przetwarzamy
 
@@ -96,10 +121,12 @@ Dane przetwarzamy w celu:
 - utworzenia i obsługi konta użytkownika,
 - umożliwienia korzystania z funkcji aplikacji,
 - zapisywania spacerów i tras GPS,
+- przyznawania nagród i prowadzenia rankingu,
 - obsługi zgłoszeń problemów,
-- zapewnienia bezpieczeństwa i poprawnego działania aplikacji.
+- zapewnienia bezpieczeństwa i poprawnego działania aplikacji,
+- ulepszania aplikacji i naprawiania błędów, jeśli użytkownik wyraził na to zgodę.
 
-Podstawą przetwarzania danych jest w szczególności wykonanie usługi świadczonej drogą elektroniczną oraz prawnie uzasadniony interes administratora polegający na utrzymaniu i zabezpieczeniu działania aplikacji.
+Podstawą przetwarzania danych jest w szczególności wykonanie usługi świadczonej drogą elektroniczną oraz prawnie uzasadniony interes administratora polegający na utrzymaniu i zabezpieczeniu działania aplikacji. Statystyki użycia i raporty o awariach przetwarzamy na podstawie zgody użytkownika.
 
 ## 8. Gdzie przechowywane są dane
 
@@ -109,7 +136,9 @@ Dane aplikacji mogą być przetwarzane z wykorzystaniem następujących usług t
 - **Neon** — baza danych PostgreSQL,
 - **Cloudflare R2** — przechowywanie zdjęć,
 - **Google Maps / Apple Maps** — wyświetlanie map,
-- **Google OAuth** — logowanie przez Google.
+- **Google OAuth** — logowanie przez Google,
+- **Apple** — logowanie przez Apple,
+- **Google Firebase** — statystyki użycia i raporty o awariach, za zgodą użytkownika.
 
 Dane mogą być przetwarzane przez dostawców infrastruktury technicznej zgodnie z ich zasadami bezpieczeństwa i ochrony danych.
 
@@ -117,7 +146,7 @@ Dane mogą być przetwarzane przez dostawców infrastruktury technicznej zgodnie
 
 Dane przechowujemy tak długo, jak użytkownik posiada konto w aplikacji lub jak długo jest to potrzebne do działania aplikacji.
 
-Użytkownik może usunąć konto. Po usunięciu konta usuwane są dane konta, dane pupili, zdjęcia, historia spacerów, trasy GPS, zgłoszenia problemów powiązane z kontem oraz dane lokalne z urządzenia.
+Użytkownik może usunąć konto. Po usunięciu konta usuwane są dane konta, dane pupili, zdjęcia, historia spacerów, trasy GPS, nagrody, wynik w rankingu, zgłoszenia problemów powiązane z kontem oraz dane lokalne z urządzenia.
 
 ## 10. Usunięcie konta i danych
 
@@ -130,6 +159,7 @@ Po potwierdzeniu usunięcia konta:
 - usuwane są dane pupili,
 - usuwane są zdjęcia użytkownika i pupili z naszego storage, jeśli należą do naszego storage,
 - usuwana jest historia spacerów i trasy GPS,
+- usuwane są nagrody, a użytkownik znika z rankingu,
 - usuwane są zgłoszenia problemów powiązane z kontem,
 - usuwane są żądania resetowania hasła,
 - na urządzeniu czyszczone są tokeny, cache profilu, lokalne dane pupili, cache spacerów, pending sync oraz artefakty GPS/tracking.
@@ -144,6 +174,7 @@ Użytkownik ma prawo do:
 - ograniczenia przetwarzania,
 - sprzeciwu wobec przetwarzania,
 - przeniesienia danych, jeśli ma to zastosowanie,
+- wycofania zgody w dowolnym momencie, bez wpływu na wcześniejsze przetwarzanie,
 - złożenia skargi do właściwego organu nadzorczego.
 
 W sprawach dotyczących danych osobowych można skontaktować się pod adresem: **petgpsapp@gmail.com**.
